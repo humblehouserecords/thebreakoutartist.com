@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thebreakoutartist.com/sitemap.xml
