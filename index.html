@@ -186,7 +186,7 @@ a.ep:hover{border-color:var(--line-2);transform:translateY(-2px)}
 @media (max-width:560px){.cast-grid{grid-template-columns:1fr}}
 .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .card .photo{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--panel-2)}
-.card .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .5s ease,filter .3s}
+.card .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 27%;transition:transform .5s ease,filter .3s}
 .card:hover .photo img{transform:scale(1.04)}
 .card .photo::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(180deg,transparent,rgba(27,23,27,.96))}
 .card .name{position:absolute;left:20px;right:20px;bottom:16px;z-index:1}
@@ -212,10 +212,10 @@ a.ep:hover{border-color:var(--line-2);transform:translateY(-2px)}
 #judges{background:var(--ink-2)}
 .judge-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 @media (max-width:760px){.judge-grid{grid-template-columns:1fr}}
-.judge{display:grid;grid-template-columns:200px 1fr;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.judge{display:grid;grid-template-columns:230px 1fr;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 @media (max-width:460px){.judge{grid-template-columns:1fr}.judge .photo{aspect-ratio:4/3}}
-.judge .photo{background:var(--panel-2);min-height:240px}
-.judge .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.judge .photo{background:var(--panel-2);min-height:300px;max-height:360px;overflow:hidden}
+.judge .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0%}
 .judge .txt{padding:24px;display:flex;flex-direction:column;gap:12px}
 .judge h3{font-size:38px}
 .judge .role{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
@@ -380,7 +380,7 @@ footer nav a:hover{color:var(--cream)}
         <div class="reveal" id="trailer">
           <div class="yt" data-id="xPFVhFc1zp4">
             <button type="button" aria-label="Play the official trailer">
-              <img src="https://i.ytimg.com/vi/xPFVhFc1zp4/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xPFVhFc1zp4/hqdefault.jpg'">
+              <img src="trailer-poster.jpg" alt="" loading="lazy">
               <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
               <span class="cap">Official trailer</span>
             </button>
