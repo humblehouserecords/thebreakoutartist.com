@@ -3,6 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8DJ3ZT0DV8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8DJ3ZT0DV8');
+  // Count clicks on any "Apply for Season 2" link (goes to the foundation's casting form)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (a && /humbleartistfoundation\.com\/breakout-artist/.test(a.href)) {
+      gtag('event', 'season2_apply_click', { link_url: a.href, link_text: (a.textContent || '').trim() });
+    }
+  });
+</script>
 <title>The Breakout Artist | Music Competition Series · Watch Free on YouTube</title>
 <meta name="description" content="Six underground producers. Three days. One shot to break out. The Breakout Artist is a music competition series filmed in St. Pete, Florida. Watch free on YouTube. New episodes Mondays at 7 PM ET.">
 <link rel="canonical" href="https://thebreakoutartist.com/">
@@ -521,7 +536,7 @@ footer nav a:hover{color:var(--cream)}
   <div class="wrap">
     <div class="row">
       <div>
-        <a class="brand" href="#top">THE <span style="color:var(--gold)">BREAKOUT</span> ARTIST</a>
+        <a class="brand" href="#top">THE <span style="color:var(--gold)">BREAKOUT</span> ARTIST<sup style="font-size:.45em;vertical-align:super;margin-left:2px">™</sup></a>
         <p style="margin-top:10px;max-width:46ch">A Humble House Records production. Season 2 casting by The Humble Artist Foundation.</p>
       </div>
       <div class="social" aria-label="Follow the show">
@@ -534,7 +549,7 @@ footer nav a:hover{color:var(--cream)}
       <nav aria-label="Footer">
         <a href="#watch">Watch</a><a href="#cast">Cast</a><a href="#judges">Judges</a><a href="#soundtrack">Soundtrack</a><a href="#season2">Apply</a><a href="https://humbleartistfoundation.com/" target="_blank" rel="noopener">The Humble Artist Foundation</a>
       </nav>
-      <p>© 2026 Humble House Records, LLC. All rights reserved.</p>
+      <p>THE BREAKOUT ARTIST™ &amp; © 2026 Humble House Records, LLC. All rights reserved.</p>
     </div>
   </div>
 </footer>
