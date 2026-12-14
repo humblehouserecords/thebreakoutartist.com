@@ -268,6 +268,13 @@ a.ep:hover{border-color:var(--line-2);transform:translateY(-2px)}
 .partner h2{font-size:clamp(36px,5.5vw,60px);margin:12px 0 16px}
 .partner ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .partner li{background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+/* SPONSORS */
+#sponsors{padding-top:24px}
+.sponsor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.sponsor{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.sponsor-tier{font:600 12px/1.2 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0}
+.sponsor img{display:block;width:100%;max-width:480px;height:auto}
+.sponsor figcaption{color:var(--muted);font-size:15px}
 .partner li b{display:block;margin-bottom:4px}
 .partner li span{color:var(--muted);font-size:14px}
 
@@ -279,6 +286,7 @@ footer .brand{font-size:30px;color:var(--cream)}
 .social a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--cream);transition:border-color .2s,background .2s}
 .social a:hover{border-color:var(--gold);background:rgba(242,179,61,.1)}
 .social svg{width:19px;height:19px;fill:currentColor}
+footer nav{display:flex;flex-wrap:wrap;row-gap:8px;min-width:0}
 footer nav a{color:var(--muted);text-decoration:none;margin-right:18px;font-weight:600}
 footer nav a:hover{color:var(--cream)}
 .fine{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
@@ -530,6 +538,25 @@ footer nav a:hover{color:var(--cream)}
       </div>
     </div>
   </section>
+
+  <section id="sponsors" aria-labelledby="sponsors-h">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Sponsorship</p>
+          <h2 id="sponsors-h">Our <span class="gold">sponsors</span></h2>
+        </div>
+        <p class="lede">The Breakout Artist is made possible by the businesses that back it. Thank you.</p>
+      </div>
+      <div class="sponsor-grid reveal">
+        <figure class="sponsor">
+          <p class="sponsor-tier">Season 1 sponsor</p>
+          <img src="phat-basslines.png" alt="Phat Basslines" width="480" height="101" loading="lazy">
+          <figcaption>Camera equipment provided by Phat Basslines</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -547,7 +574,7 @@ footer nav a:hover{color:var(--cream)}
     </div>
     <div class="fine">
       <nav aria-label="Footer">
-        <a href="#watch">Watch</a><a href="#cast">Cast</a><a href="#judges">Judges</a><a href="#soundtrack">Soundtrack</a><a href="#season2">Apply</a><a href="https://humbleartistfoundation.com/" target="_blank" rel="noopener">The Humble Artist Foundation</a>
+        <a href="#watch">Watch</a><a href="#cast">Cast</a><a href="#judges">Judges</a><a href="#soundtrack">Soundtrack</a><a href="#season2">Apply</a><a href="#sponsors">Sponsors</a><a href="https://humbleartistfoundation.com/" target="_blank" rel="noopener">The Humble Artist Foundation</a>
       </nav>
       <p>THE BREAKOUT ARTIST™ &amp; © 2026 Humble House Records, LLC. All rights reserved.</p>
     </div>
