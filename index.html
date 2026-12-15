@@ -16,6 +16,10 @@
     if (a && /humbleartistfoundation\.com\/breakout-artist/.test(a.href)) {
       gtag('event', 'season2_apply_click', { link_url: a.href, link_text: (a.textContent || '').trim() });
     }
+    // Count clicks on the "Support Season 2" Stripe checkout link
+    if (a && /buy\.stripe\.com\//.test(a.href)) {
+      gtag('event', 'season2_support_click', { link_url: a.href, link_text: (a.textContent || '').trim() });
+    }
   });
 </script>
 <title>The Breakout Artist | Music Competition Series · Watch Free on YouTube</title>
@@ -275,6 +279,13 @@ a.ep:hover{border-color:var(--line-2);transform:translateY(-2px)}
 .sponsor-tier{font:600 12px/1.2 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0}
 .sponsor img{display:block;width:100%;max-width:480px;height:auto}
 .sponsor figcaption{color:var(--muted);font-size:15px}
+.support{margin-top:20px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:32px}
+@media (max-width:860px){.support{grid-template-columns:1fr;padding:28px}}
+.support h3{font-size:clamp(30px,4vw,44px);margin:12px 0 12px}
+.support p{margin:0}
+.support .support-copy{color:var(--muted)}
+.support .btn{width:100%}
+.support-note{color:var(--muted);font-size:13px;margin-top:12px!important;text-align:center}
 .partner li b{display:block;margin-bottom:4px}
 .partner li span{color:var(--muted);font-size:14px}
 
@@ -554,6 +565,17 @@ footer nav a:hover{color:var(--cream)}
           <img src="phat-basslines.png" alt="Phat Basslines" width="480" height="101" loading="lazy">
           <figcaption>Camera equipment provided by Phat Basslines</figcaption>
         </figure>
+      </div>
+      <div class="support reveal" id="support">
+        <div>
+          <p class="sponsor-tier">Support Season 2</p>
+          <h3>Back the next <span class="gold">breakout</span></h3>
+          <p class="support-copy">Chip in any amount to help make Season 2. Give $25 or more and your name goes in the Season 2 end credits.</p>
+        </div>
+        <div>
+          <a class="btn btn-gold" href="https://buy.stripe.com/4gM00ib9egKN46V4mNao800" target="_blank" rel="noopener">Support Season 2</a>
+          <p class="support-note">Secure checkout by Stripe. Payments go to Humble House Records, LLC and are not tax-deductible.</p>
+        </div>
       </div>
     </div>
   </section>
