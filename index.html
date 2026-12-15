@@ -437,7 +437,7 @@ footer nav a:hover{color:var(--cream)}
           <h2 id="cast-h">The <span class="gold">producers</span></h2>
         </div>
         <label class="cast-tools">
-          <span>Show results through Episode 1</span>
+          <span>Show results through Episode 2</span>
           <span class="switch"><input type="checkbox" id="resultsToggle" checked><span></span></span>
         </label>
       </div>
@@ -612,17 +612,17 @@ footer nav a:hover{color:var(--cream)}
      at:"2026-12-08T00:00:00Z", when:"Premiered Mon, Dec 7"},
     {n:2, id:"NWomYCjvB_8", day:"Day 2 · The Street", title:"No Studio, No Social Media: The Street Hustle Challenge",
      desc:"The four remaining producers take it to the streets of St. Pete to win over strangers. Only the Golden Ticket holder gets to use social media.",
-     at:"2026-12-15T00:00:00Z", when:"Mon, Dec 14 · 7 PM ET"},
+     at:"2026-12-15T00:00:00Z", when:"Premiered Mon, Dec 14"},
     {n:3, id:"DA_qJbN5qLg", day:"Day 3 · The Stage", title:"Finale: Live DJ Sets on the St. Pete Pier",
-     desc:"The finalists play live on the St. Pete Pier. Who breaks out?",
-     at:"2026-12-22T00:00:00Z", when:"Mon, Dec 21 · 7 PM ET", finale:true, reminder:false}
+     desc:"The final three play live on the St. Pete Pier. Who breaks out?",
+     at:"2026-12-22T00:00:00Z", when:"Mon, Dec 21 · 7 PM ET", finale:true}
   ];
-  var RESULTS_THROUGH = 1; // episodes whose results are shown on the cast cards
+  var RESULTS_THROUGH = 2; // episodes whose results are shown on the cast cards
   var CAST = [
-    {name:"Serafin", role:"DJ & producer", short:"wUckrEk9E4A", quote:"I don't have a plan B.", status:"win", label:"Day 1 winner"},
-    {name:"Salvatore AM", role:"Producer · Medellín, Colombia", short:"u-1fHPD28BU", quote:"I almost quit once.", status:"win", label:"Golden Ticket"},
-    {name:"K Vibes", role:"House & bass DJ · Tampa", short:"pddDsLdo-Lk", quote:"15 years in, still here to make you move.", status:"in", label:"Still competing"},
-    {name:"Vanity", role:"DJ & producer", short:"pX7bjIbZVWQ", quote:"You can't rush art.", status:"in", label:"Still competing"},
+    {name:"Salvatore AM", role:"Producer · Medellín, Colombia", short:"u-1fHPD28BU", quote:"I almost quit once.", status:"win", label:"Finalist"},
+    {name:"K Vibes", role:"House & bass DJ · Tampa", short:"pddDsLdo-Lk", quote:"15 years in, still here to make you move.", status:"win", label:"Finalist"},
+    {name:"Vanity", role:"DJ & producer", short:"pX7bjIbZVWQ", quote:"You can't rush art.", status:"win", label:"Finalist"},
+    {name:"Serafin", role:"DJ & producer", short:"wUckrEk9E4A", quote:"I don't have a plan B.", status:"out", label:"Eliminated · Day 2"},
     {name:"Dior", role:"Producer", short:"JUL2z3UTkGc", quote:"If it's not 100%, I don't put it out.", status:"out", label:"Eliminated · Day 1"},
     {name:"DJ Croixboi", role:"Traveling DJ · Palmetto, FL by way of Ohio", short:"1N9w9Tc_TbQ", quote:"I'm my own competition.", status:"out", label:"Eliminated · Day 1"}
   ];
