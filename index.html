@@ -10,10 +10,10 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-8DJ3ZT0DV8');
-  // Count clicks on any "Apply for Season 2" link (goes to the foundation's casting form)
+  // Count clicks on any "Apply for Season 2" link (goes to the Season 2 Google Form)
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a') : null;
-    if (a && /humbleartistfoundation\.com\/breakout-artist/.test(a.href)) {
+    if (a && /docs\.google\.com\/forms\/d\/e\/1FAIpQLScu2I0ConeLk4jdMCMP8_SfLH33owLiVzz75dswChMldwMayw/.test(a.href)) {
       gtag('event', 'season2_apply_click', { link_url: a.href, link_text: (a.textContent || '').trim() });
     }
     // Count clicks on the "Support Season 2" Stripe checkout link
@@ -514,15 +514,16 @@ footer nav a:hover{color:var(--cream)}
   <section class="s2" id="season2" aria-labelledby="s2-h">
     <div class="wrap">
       <div class="reveal">
-        <p class="eyebrow">Season 2 casting is open</p>
+        <p class="eyebrow">Season 2 casting is open · New York City · May 2027</p>
         <h2 id="s2-h">Think you can <span class="gold">break out?</span></h2>
-        <p class="lede">We're looking for underground producers and DJs who are ready to compete. Casting runs through The Humble Artist Foundation, a St. Pete nonprofit that creates performance opportunities for underground artists.</p>
+        <p class="lede">Season 2 films in New York City in May 2027. We're looking for underground producers and DJs who are ready to compete. Apply below, and selected applicants will be invited to an interview. Casting runs through The Humble Artist Foundation, a St. Pete nonprofit that creates performance opportunities for underground artists.</p>
         <ul class="checks">
           <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><path d="M5 12l5 5 9-11"/></svg>Producers, DJs, or both</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><path d="M5 12l5 5 9-11"/></svg>Send a link to your music and tell us about yourself</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><path d="M5 12l5 5 9-11"/></svg>18+ and available in NYC for filming in May</li>
         </ul>
         <div class="actions">
-          <a class="btn btn-gold" href="https://humbleartistfoundation.com/breakout-artist/#contact-form-447" target="_blank" rel="noopener">Apply for Season 2</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLScu2I0ConeLk4jdMCMP8_SfLH33owLiVzz75dswChMldwMayw/viewform" target="_blank" rel="noopener">Apply for Season 2</a>
           <a class="btn btn-ghost" href="https://youtu.be/R-Zky0YPPeo" target="_blank" rel="noopener">See what you're in for</a>
         </div>
       </div>
